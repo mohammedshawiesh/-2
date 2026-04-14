@@ -1,0 +1,10 @@
+:root {
+  --primaryColor: #ff5c31;
+  --primaryLight80Color: rgba(255, 120, 87, 0.8);
+  --darkColor: #495057;;
+  --blockColor: rgb(0, 0, 0);
+  --block75Color: rgba(0, 0, 0, 0.75);
+  --block50Color: rgba(0, 0, 0, 0.5);
+  --block15Color: rgba(0, 0, 0, 0.15);
+  --whiteColor: #ffffff;
+}
